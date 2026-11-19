@@ -29,3 +29,12 @@ then follow the instructions on screen
 | Breadboard | Solderless prototyping board for assembling and testing circuits. | — |
 | [12 V, 10 A Power Supply](https://www.amazon.in/dp/B0FV8J4NDJ?ref=ppx_yo2ov_dt_b_fed_asin_title) | Provides a 12 V DC supply with a maximum rated current of 10 A for the system. | <a href="images/power-supply.png" target="_blank"><img src="images/power-supply.png" width="70" alt="nema 17 motor" /></a> |
 | 3D-Printed Parts | Custom components used to mount the motors, and hold the cube. | <a href="3d printed parts/" target="_blank">STLs</a> |
+
+
+It's okay to experiment on breadboard and nema 17 few times. But for the complete project it's not recommended to use bread board, as the motors can draw about 1.5amp current. breadboard is not recommended for this. it's best to setup the circuit on perfboard or pcb once done with experimenting. 
+
+I've used perfboard. for this you will need these things:
+1. perfboard
+2. soldering iron (solder, paste, tip cleaner)
+3. 22awg wires
+4. male and female headers
