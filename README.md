@@ -38,3 +38,12 @@ I've used perfboard. for this you will need these things:
 2. soldering iron (solder, paste, tip cleaner)
 3. 22awg wires
 4. male and female headers
+
+<a href="images/order1.png" target="_blank">Order Screenshots</a>
+
+
+
+## Acknowledgements
+
+- **3D Model Files:** Thanks to [wangyuyyt](https://github.com/wangyuyyt/rubik_cube_solver) for the original STL files. These files were modified and adapted for this project.
+- **Stepper Motor Testing:** Thanks to the [creator of this video](https://youtu.be/jgeg-DBU5fw) for the reference demonstration of single stepper motor control using the DRV8825 driver.
